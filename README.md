@@ -245,37 +245,6 @@ The GUI window should open automatically.
 
 ---
 
-## 🐛 Troubleshooting
-
-### Issue: Icon not found
-**Solution**: Ensure `assets/logo.ico` exists in the project directory. The app will continue without the icon if it's missing.
-
-### Issue: Dependencies not installing
-**Solution**: Update pip first:
-```bash
-pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-### Issue: "tkinter not found" error
-**Solution**: Install tkinter for your OS:
-- **Ubuntu/Debian**: `sudo apt-get install python3-tk`
-- **MacOS**: Should come with Python
-- **Windows**: Already included with Python
-
-### Issue: Image operations are slow
-**Solution**: Use smaller images or reduce kernel sizes in filter operations.
-
----
-
-## 📝 Code Quality Improvements Made
-
-✅ **Fixed cross-platform path compatibility** in `ui/app_layout.py`
-- Changed from Windows-style backslash (`assets\logo.ico`) to cross-platform pathlib approach
-- Application now works on Windows, macOS, and Linux
-
----
-
 ## 🎨 Customization
 
 ### Change Window Size
